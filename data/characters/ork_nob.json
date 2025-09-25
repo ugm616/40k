@@ -1,0 +1,9 @@
+{
+  "name": "Ork Nob",
+  "faction": "Orks",
+  "stats": { "WS": 4, "BS": 2, "S": 5, "T": 4, "W": 2, "I": 3, "A": 3, "Ld": 7, "Sv": 4 },
+  "equipment": ["Big Choppa"],
+  "traits": ["furious_charge", "rending"],
+  "tags": ["brutal", "xenos", "melee"],
+  "image": "images/orknob.png"
+}

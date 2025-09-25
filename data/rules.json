@@ -1,0 +1,37 @@
+{
+  "atsknf": {
+    "id": "atsknf",
+    "name": "And They Shall Know No Fear",
+    "description": "Immune to morale penalties; reroll failed morale checks.",
+    "phase": "morale",
+    "priority": 50
+  },
+  "power_armor": {
+    "id": "power_armor",
+    "name": "Power Armor",
+    "description": "Has a 3+ armor save; cannot be reduced below 6+ by AP.",
+    "phase": "savingThrow",
+    "priority": 10
+  },
+  "fnp6": {
+    "id": "fnp6",
+    "name": "Feel No Pain (6+)",
+    "description": "After failing a save, roll a 6+ to ignore the wound.",
+    "phase": "postSave",
+    "priority": 20
+  },
+  "furious_charge": {
+    "id": "furious_charge",
+    "name": "Furious Charge",
+    "description": "On the charge, gain +1 Strength and +1 Initiative this round.",
+    "phase": "roundStart",
+    "priority": 30
+  },
+  "rending": {
+    "id": "rending",
+    "name": "Rending",
+    "description": "On a wound roll of 6, counts as AP2.",
+    "phase": "woundRoll",
+    "priority": 15
+  }
+}

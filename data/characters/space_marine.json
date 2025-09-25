@@ -1,0 +1,9 @@
+{
+  "name": "Space Marine Veteran",
+  "faction": "Adeptus Astartes",
+  "stats": { "WS": 4, "BS": 4, "S": 4, "T": 4, "W": 2, "I": 4, "A": 2, "Ld": 9, "Sv": 3 },
+  "equipment": ["Bolt Pistol", "Chainsword"],
+  "traits": ["atsknf", "power_armor", "fnp6"],
+  "tags": ["disciplined", "elite", "human", "imperium"],
+  "image": "images/spacemarine.png"
+}

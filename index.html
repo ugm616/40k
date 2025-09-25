@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>40K Death Battle</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Oswald font -->
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>40K Death Battle</h1>
+      <div class="actions">
+        <select id="charASelect" class="select"></select>
+        <select id="charBSelect" class="select"></select>
+        <button id="simulateBtn">Simulate Battle</button>
+        <button id="multiBtn">Run 100 Simulations</button>
+      </div>
+    </header>
+    <main>
+      <div class="col">
+        <div class="card">
+          <h2 id="aName">Attacker</h2>
+          <img id="aImage" src="" alt="Character image" class="char-image">
+          <div class="stats" id="aStats"></div>
+          <div id="aTraits"></div>
+          <div class="healthbar">
+            <div class="healthbar-fill" id="aHealth"></div>
+          </div>
+        </div>
+        <div class="card">
+          <h2 id="bName">Defender</h2>
+          <img id="bImage" src="" alt="Character image" class="char-image">
+          <div class="stats" id="bStats"></div>
+          <div id="bTraits"></div>
+          <div class="healthbar">
+            <div class="healthbar-fill" id="bHealth"></div>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card">
+          <h2>Battle log</h2>
+          <div class="log" id="log"></div>
+        </div>
+      </div>
+    </main>
+    <footer>Font: Oswald · Dark mode · v0.2</footer>
+  </div>
+
+  <script src="js/engine.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>
